@@ -1,5 +1,3 @@
-"""Windows Junk File Cleaner.  Requires: pip install customtkinter"""
-
 import ctypes
 import os
 import queue
